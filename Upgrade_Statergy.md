@@ -10,7 +10,7 @@
 
 ## 2. Critical Audit Checklist
 
-We have to check these things because they changed in the newer versions of PostgreSQL. If we don't check them, the application might stop working after the upgrade. We should also check any other special features we are using in our database.
+We have to check these things because they changed in the newer versions of PostgreSQL. These are some examples of the important things to check. We should also check any other special features we are using in our database.
 
 1. **Date/Time data types**       -> abstime, reltime, tinterval columns
 2. **tsearch2 extension**         -> check installed extensions
@@ -24,7 +24,7 @@ We have to check these things because they changed in the newer versions of Post
 
 ## 3. Phase 1: Pre-Upgrade Audit SQL
 
-We need to run these SQL queries to find any issues before we start. These are the main things that can block our upgrade according to AWS.
+We need to run SQL queries like these before we start. These are some examples of the main checks to find possible upgrade issues based on AWS and other sources.
 
 1. **Check for Old Data Types** (abstime, reltime, tinterval)
 This data cannot be migrated to version 12+. Must be converted.
